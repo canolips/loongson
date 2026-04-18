@@ -1,0 +1,27 @@
+# 嵌入式工具链（龙芯/ARM等）
+sdk/
+toolchains/
+*.so
+*.a
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+
+# 编译输出
+build/
+Debug/
+Release/
+*.exe
+*.dll
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# 其他
+*.log
